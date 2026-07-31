@@ -4,25 +4,19 @@ package HospitalManagementSystem;
 
 
 
-// ============================================================
-//  STUDENT INFORMATION  --  replace the values below
-// ============================================================
-//  Do NOT change the variable names — only change the values.
-// ============================================================
+
 
 import java.io.*;
 import java.util.Scanner;
 
-/**
- * Main class for the Hospital Management System.
- * Reads commands from input.txt and writes output to output.txt.
- *
- * DO NOT MODIFY THIS FILE (except for your Student ID and Name above).
- */
+
+// Main class for the Hospital Management System.
+ 
+
 public class Main {
 
-    static final String STUDENT_ID   = "";
-    static final String STUDENT_NAME = "";
+    static final String STUDENT_ID   = "Your_ID";
+    static final String STUDENT_NAME = "Reema Alghamdi";
 
     public static void main(String[] args) {
         HospitalSystem system = new HospitalSystem();
