@@ -15,7 +15,7 @@ import java.util.Scanner;
 
 public class Main {
 
-    static final String STUDENT_ID   = "Your_ID";
+    static final String STUDENT_ID   = "";
     static final String STUDENT_NAME = "Reema Alghamdi";
 
     public static void main(String[] args) {
